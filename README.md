@@ -1,23 +1,55 @@
-# Teatro View Modes
-[![Project Status: WIP – Initial development is in progress, but there has not yet been a stable, usable release suitable for the public.](https://www.repostatus.org/badges/latest/WIP.svg)](https://www.repostatus.org/#WIP)
+# Teatro Musicado SP
 
-This repo contains a plugin that registers a list of Extra View Modes for Tainacan [Tainacan](https://tainacan.org). This source code is also a good example of how to implement [third party view modes](https://tainacan.github.io/tainacan-wiki/#/plugin-extra-view-modes) for Tainacan, which can be learned in the Tainacan Wiki: https://tainacan.github.io/tainacan-wiki/#/dev/extra-view-modes.
+<p align="left">
+  <img src="https://www.repostatus.org/badges/latest/wip.svg" alt="Project Status: WIP" />
+  <img src="https://img.shields.io/badge/license-GPL--3.0-blue.svg" alt="License: GPL-3.0" />
+  <img src="https://img.shields.io/badge/área-Humanidades%20Digitais-6b4226.svg" alt="Humanidades Digitais" />
+  <img src="https://img.shields.io/badge/stack-WordPress%20%2B%20Tainacan-21759b.svg" alt="WordPress + Tainacan" />
+</p>
 
-## The Extra View Modes
+> Repositório de apoio institucional do projeto **Teatro Musicado SP** — utilizado para documentação técnica (Wiki) e gestão de atividades (Projects).
 
-Table Grouped By
-: A table view mode that displays its content in gruped mode.
+- 🔗 **Site do projeto:** [wp.teatromusicadosp.com.br](https://wp.teatromusicadosp.com.br/)
+- 📖 **Documentação técnica:** [Wiki deste repositório](https://github.com/biancakaiser/teatromusicadosp/wiki)
+- 📋 **Quadro de atividades:** [Projects deste repositório](https://github.com/biancakaiser/teatromusicadosp/projects)
+- 🐛 **Issues e bugs:** [Issues deste repositório](https://github.com/biancakaiser/teatromusicadosp/issues)
 
-## Installation
+---
 
-Like any other WordPress plugin, just move the `teatro-viewmodes` folder to your plugins folder.
+## Sobre o projeto
 
-## Build it!
+**Teatro Musicado SP** é um projeto de pesquisa em Humanidades Digitais que mapeia e disponibiliza acervo relacionado ao teatro musicado paulistano, com foco em produções do início do século XX. O projeto integra pesquisa histórica, curadoria de acervo e desenvolvimento técnico, reunindo documentação, imagens e registros em uma plataforma digital de acesso público.
 
-Get inside the plugin directory and build it his dependencies:
+O projeto é desenvolvido no âmbito de uma bolsa **FAPESP (modalidade TT-4A)**, com uma frente técnica responsável por todo o ciclo de vida do sistema — da pesquisa e desenho de solução até a implementação, documentação e gestão do projeto.
 
-```sh
-cd teatro-viewmodes/components
-npm install
-npm run build
-```
+## Finalidade deste repositório
+
+Este repositório **não concentra necessariamente todo o código-fonte do site**. Sua função principal é servir como **estrutura institucional de apoio** ao projeto, sendo utilizado para:
+
+- **Wiki** — documentação técnica de arquitetura, decisões de infraestrutura, processos de migração e demais registros de conhecimento do projeto;
+- **Projects** — quadro Kanban para gestão e rastreabilidade das atividades (Épicos → Histórias → Tarefas), seguindo a metodologia híbrida do projeto (Double Diamond + Design Sprint + Scrumban);
+- **Issues** — registro de problemas técnicos, melhorias e pendências vinculadas às atividades do quadro;
+- **Código-fonte** — quando aplicável, plugins e customizações desenvolvidas especificamente para a stack WordPress + Tainacan do projeto.
+
+## Stack do projeto
+
+| Camada | Tecnologia |
+| --- | --- |
+| CMS / Gestão de acervo | WordPress + [Tainacan](https://tainacan.org) |
+| Infraestrutura | Google Cloud Platform (VM) |
+| Versionamento | Git + GitHub |
+| Metodologia | Double Diamond, Design Sprint e Scrumban |
+
+## Metodologia e gestão
+
+A gestão de requisitos e atividades do projeto segue uma hierarquia de **Épico → História de Usuário → Tarefa**, organizada em quadro Kanban dentro da aba **Projects** deste repositório. Documentos de metodologia, arquitetura e processos de negócio ficam registrados na **Wiki**, mantendo o histórico de decisões acessível tanto para a equipe técnica quanto para os demais colaboradores do projeto de pesquisa.
+
+## Licença
+
+Este repositório está licenciado sob os termos da [GPL-3.0](./LICENSE).
+
+## Contato
+
+Dúvidas ou sugestões sobre o projeto podem ser abertas como uma [Issue](https://github.com/biancakaiser/teatromusicadosp/issues) neste repositório.
+
+**Responsável técnica:** Bianca Castro — biancakaiserc@gmail.com
