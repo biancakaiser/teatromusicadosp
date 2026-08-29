@@ -4,21 +4,23 @@ O Tainacan concentra sua operação em uma área própria dentro do painel. No m
 
 ## O Repositório
 
-A tela inicial do Tainacan é o Repositório — a visão geral do acervo. É a partir dele que se chega a todas as demais áreas. Retomando a analogia: o Repositório é a sala inteira onde ficam os armários.
+<figure><img src="../.gitbook/assets/screencapture-wp-teatromusicadosp-com-br-wp-admin-admin-2026-08-28-10_46_38.png" alt=""><figcaption></figcaption></figure>
+
+A tela inicial do Tainacan é o Repositório, a visão geral do acervo. É a partir dele que se chega a todas as demais áreas. Retomando a analogia: o Repositório é a sala inteira onde ficam os armários.
 
 O menu interno do Tainacan apresenta, de modo geral, as seguintes seções:
 
-| Seção | O que contém |
-| --- | --- |
-| Coleções | A lista de todas as coleções do acervo. Ponto de partida para o trabalho diário de cadastro. |
-| Itens | A visão de itens no nível do repositório, atravessando todas as coleções de uma vez. |
-| Metadados | Os metadados do repositório, que valem para todas as coleções (ver seção 3). |
-| Filtros | Os filtros do repositório, que valem para todas as coleções (ver seção 4). |
-| Taxonomias | As listas de termos controlados, compartilhadas por todo o acervo (ver seção 11). |
-| Importadores | Ferramentas de entrada de dados em massa, incluindo o importador CSV (ver seção 15). |
-| Exportadores | Ferramentas de saída de dados, para gerar planilhas a partir do acervo (ver seção 14). |
-| Atividades | O histórico de alterações: quem mudou o quê e quando. |
-| Configurações | Opções gerais de comportamento do plugin. |
+| Seção         | O que contém                                                                                 |
+| ------------- | -------------------------------------------------------------------------------------------- |
+| Coleções      | A lista de todas as coleções do acervo. Ponto de partida para o trabalho diário de cadastro. |
+| Itens         | A visão de itens no nível do repositório, atravessando todas as coleções de uma vez.         |
+| Metadados     | Os metadados do repositório, que valem para todas as coleções (ver seção 3).                 |
+| Filtros       | Os filtros do repositório, que valem para todas as coleções (ver seção 4).                   |
+| Taxonomias    | As listas de termos controlados, compartilhadas por todo o acervo (ver seção 11).            |
+| Importadores  | Ferramentas de entrada de dados em massa, incluindo o importador CSV (ver seção 15).         |
+| Exportadores  | Ferramentas de saída de dados, para gerar planilhas a partir do acervo (ver seção 14).       |
+| Atividades    | O histórico de alterações: quem mudou o quê e quando.                                        |
+| Configurações | Opções gerais de comportamento do plugin.                                                    |
 
 {% hint style="info" %}
 **Dois níveis: repositório e coleção**
@@ -38,3 +40,8 @@ Esta é a distinção mais importante do Tainacan e vale a pena fixá-la desde j
 
 O Tainacan exibe uma trilha de navegação no topo da tela, indicando o caminho percorrido (por exemplo, Repositório > Coleções > Peças). Ela funciona como um mapa: cada parte do caminho é clicável e permite voltar um nível.
 {% endhint %}
+
+<figure><img src="../.gitbook/assets/Collection01.gif" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screencapture-wp-teatromusicadosp-com-br-wp-admin-admin-2026-08-28-10_46_59.png" alt=""><figcaption></figcaption></figure>
+

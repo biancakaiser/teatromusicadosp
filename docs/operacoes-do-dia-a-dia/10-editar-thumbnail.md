@@ -1,4 +1,4 @@
-# 10. Como editar a thumbnail
+# 11. Como editar a thumbnail
 
 A thumbnail — ou miniatura — é a imagem que representa o item nas listagens, nas buscas e nos destaques do site. É o primeiro contato visual do público com o registro, e por isso merece atenção.
 
@@ -11,6 +11,8 @@ Quando o documento do item é uma imagem ou um PDF, o Tainacan costuma gerar a m
 3. Clique para editar ou substituir a imagem atual.
 4. Escolha uma das opções disponíveis: enviar um novo arquivo, usar um arquivo da Biblioteca de Mídia ou selecionar um dos anexos do item.
 5. Confirme a seleção e salve o item.
+
+<figure><img src="../.gitbook/assets/Thumb.gif" alt=""><figcaption></figcaption></figure>
 
 {% hint style="success" %}
 **Escolha da imagem**

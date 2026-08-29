@@ -1,38 +1,29 @@
-# 8. Como inserir um novo item a uma coleção
+# 9. Como inserir um novo item a uma coleção
 
-1. Acesse a coleção onde o item deve ser criado.
-2. Clique no botão de adicionar novo item (normalmente o botão “+” ou “Criar novo item”, no topo da listagem).
-3. Preencha os metadados do formulário. Os campos obrigatórios são sinalizados e impedem o salvamento enquanto estiverem vazios.
-4. Defina o documento do item, escolhendo entre arquivo, URL ou texto (detalhado abaixo).
-5. Adicione anexos, se houver (ver seção 9).
-6. Ajuste a miniatura, se necessário (ver seção 10).
-7. Escolha o status: mantenha Rascunho enquanto revisa; mude para Publicado quando estiver conferido.
-8. Salve.
+1.  Acesse a coleção onde o item deve ser criado.<br>
 
-## Os três tipos de documento
+    <figure><img src="../.gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
+2.  Clique no botão de adicionar novo item (normalmente o botão “+” ou “Criar novo item”, no topo da listagem).<br>
 
-| Tipo | O que é | Quando usar |
-| --- | --- | --- |
-| Arquivo | Upload de um arquivo para o servidor | Imagens digitalizadas, PDFs, áudios e vídeos próprios |
-| URL | Endereço de um conteúdo externo | Vídeos hospedados em plataformas, páginas de terceiros |
-| Texto | Conteúdo textual digitado diretamente | Transcrições, textos integrais, verbetes |
+    <figure><img src="../.gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
+3.  Preencha os metadados do formulário. Os campos obrigatórios são sinalizados e impedem o salvamento enquanto estiverem vazios.<br>
 
-{% hint style="success" %}
-**Preferência por Arquivo**
-
-Sempre que o material for da instituição, prefira Arquivo a URL. O conteúdo passa a ficar sob controle do acervo, respeita as regras de acesso de itens privados, permite busca no texto de PDFs e gera miniatura automaticamente. URLs externas podem sair do ar sem aviso.
-{% endhint %}
+    <figure><img src="../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
+4. Adicione imagens ou anexos, se houver (ver seção 10).
+5. Ajuste a miniatura, se necessário (ver seção 11).
+6. Escolha o status: mantenha Rascunho enquanto revisa; mude para Publicado quando estiver conferido.
+7. Salve.
 
 ## Preenchendo os campos por tipo de metadado
 
-| Tipo de campo | Como preencher |
-| --- | --- |
-| Texto simples e texto longo | Digitação direta |
-| Data | Selecione no calendário ou digite no formato indicado |
-| Numérico | Apenas números, respeitando o intervalo configurado |
-| Relacionamento | Digite parte do nome e selecione o item sugerido |
-| Taxonomia | Escolha entre os termos do vocabulário |
-| Caixa de seleção | Marque uma ou mais opções da lista |
+| Tipo de campo               | Como preencher                                        |
+| --------------------------- | ----------------------------------------------------- |
+| Texto simples e texto longo | Digitação direta                                      |
+| Data                        | Selecione no calendário ou digite no formato indicado |
+| Numérico                    | Apenas números, respeitando o intervalo configurado   |
+| Relacionamento              | Digite parte do nome e selecione o item sugerido      |
+| Taxonomia                   | Escolha entre os termos do vocabulário                |
+| Caixa de seleção            | Marque uma opção da lista                             |
 
 {% hint style="warning" %}
 **Salve com frequência**

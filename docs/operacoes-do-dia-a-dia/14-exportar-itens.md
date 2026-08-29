@@ -7,12 +7,19 @@ Exportar é útil em quatro situações recorrentes: gerar cópias de segurança
 ## Passo a passo
 
 1. Acesse Tainacan > Exportadores no menu.
-2. Escolha o exportador desejado — para uso geral, o exportador CSV.
+2.  Escolha o exportador desejado — para uso geral, o exportador CSV.
+
+
+
+    <figure><img src="../.gitbook/assets/Export1.gif" alt=""><figcaption></figcaption></figure>
+
+
 3. Selecione a coleção de origem.
-4. Selecione quais metadados devem compor o arquivo. Exportar todos facilita a reimportação posterior.
-5. Ajuste as opções disponíveis, como delimitador de coluna.
-6. Inicie a exportação.
-7. Acompanhe o processamento e, ao final, faça o download do arquivo gerado.
+4. Ajuste as opções disponíveis, como delimitador de coluna.
+5. Inicie a exportação.
+6. Acompanhe o processamento e, ao final, faça o download do arquivo gerado.
+
+<figure><img src="../.gitbook/assets/Export2.gif" alt=""><figcaption></figcaption></figure>
 
 {% hint style="success" %}
 **Abrindo o CSV sem corromper os dados**

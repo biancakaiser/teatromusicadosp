@@ -1,4 +1,4 @@
-# 11. O que são Taxonomias
+# 5. O que são Taxonomias
 
 Taxonomia é um vocabulário controlado: uma lista de termos padronizados, definida pela instituição, usada para classificar os itens do acervo. A palavra vem do grego táxis (ordenação) e nomos (lei) — literalmente, a lei da ordenação.
 
@@ -19,6 +19,10 @@ Vale separar os dois conceitos, porque são gerenciados em telas diferentes. A t
 5. Defina se usuários autenticados podem inserir novos termos.
 6. Salve para prosseguir à etapa de cadastro dos termos.
 7. Adicione os termos, um a um, definindo hierarquia quando for o caso.
+
+<figure><img src="../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/Taxonomy2.gif" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Para usar a taxonomia é preciso um metadado**

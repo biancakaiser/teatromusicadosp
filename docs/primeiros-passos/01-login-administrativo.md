@@ -7,10 +7,14 @@ Todo o trabalho de cadastro e gestão acontece no painel administrativo do WordP
 O painel fica sempre no mesmo endereço do site, acrescido de /wp-admin ao final. No caso deste projeto:
 
 ```
-https://seusite.org.br/wp-admin
+https://teatromusicadosp.com.br/wp-admin
 ```
 
-Também funciona o endereço https://seusite.org.br/wp-login.php, que leva diretamente ao formulário de login. Ambos são equivalentes; o primeiro é mais fácil de memorizar.
+Também funciona o endereço https://teatromusicadosp.com.br/wp-login.php, que leva diretamente ao formulário de login. Ambos são equivalentes; o primeiro é mais fácil de memorizar.
+
+{% hint style="warning" %}
+Esse dominio é o de produção, enquanto o site estiver em desenvolvimento o dominio utilizado é https://wp.teatromusicadosp.com.br/wp-admin
+{% endhint %}
 
 ## Como entrar
 
@@ -40,3 +44,5 @@ No menu lateral, os itens nativos do WordPress (Posts, Mídia, Páginas, Coment�
 
 Evite alterar itens em Plugins, Aparência e Configurações sem falar com a equipe técnica. São áreas que afetam o funcionamento do site inteiro, e não apenas os dados do acervo.
 {% endhint %}
+
+<figure><img src="../.gitbook/assets/screencapture-wp-teatromusicadosp-com-br-wp-admin-2026-08-28-17_03_46.png" alt=""><figcaption></figcaption></figure>

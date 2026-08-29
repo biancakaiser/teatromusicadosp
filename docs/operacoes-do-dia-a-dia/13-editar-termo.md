@@ -7,15 +7,17 @@
 5. Altere os campos desejados.
 6. Salve.
 
+<figure><img src="../.gitbook/assets/Taxonomy3 (1).gif" alt=""><figcaption></figcaption></figure>
+
 ## O que pode ser editado
 
-| Campo | Função |
-| --- | --- |
-| Nome | Como o termo aparece no cadastro e no site público |
-| Descrição | Texto explicativo sobre o alcance do termo |
-| Termo pai | Define a posição do termo na hierarquia do vocabulário |
-| Imagem | Representação visual do termo, usada em algumas exibições |
-| Slug | Endereço web do termo (ver alerta abaixo) |
+| Campo     | Função                                                    |
+| --------- | --------------------------------------------------------- |
+| Nome      | Como o termo aparece no cadastro e no site público        |
+| Descrição | Texto explicativo sobre o alcance do termo                |
+| Termo pai | Define a posição do termo na hierarquia do vocabulário    |
+| Imagem    | Representação visual do termo, usada em algumas exibições |
+| Slug      | Endereço web do termo (ver alerta abaixo)                 |
 
 {% hint style="info" %}
 **Corrigir um termo corrige em todos os itens**

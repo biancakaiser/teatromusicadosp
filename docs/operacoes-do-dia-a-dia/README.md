@@ -11,4 +11,4 @@ Cadastro, edição e movimentação de dados.
 * [12. Como listar as taxonomias](12-listar-taxonomias.md)
 * [13. Como editar um termo de Taxonomia](13-editar-termo.md)
 * [14. Como exportar os itens de uma coleção](14-exportar-itens.md)
-* [15. Como importar novos itens via importador CSV](15-importar-csv.md)
+* [15. Como importar novos itens via importador CSV](/broken/pages/aMv2W06wYap43EBSfwSJ)

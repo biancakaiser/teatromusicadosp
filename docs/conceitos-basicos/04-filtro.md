@@ -1,8 +1,10 @@
-# 4. O que é um Filtro
+# 7. O que é um Filtro
 
 Filtro é o instrumento de busca refinada do acervo. É o que aparece na lateral da página de uma coleção, permitindo estreitar a listagem: apenas os itens de determinado período, de determinado gênero, de determinado autor.
 
 A relação entre metadado e filtro é direta e vale ser explicitada: o metadado é a informação registrada; o filtro é a maneira de buscar por ela. Um filtro sempre se apoia em um metadado existente. Não é possível filtrar por algo que não foi cadastrado como metadado, e criar um metadado não cria automaticamente o filtro correspondente — este precisa ser configurado à parte.
+
+<figure><img src="../.gitbook/assets/image (10).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Na analogia**
@@ -18,15 +20,19 @@ Se os metadados são as linhas da etiqueta, os filtros são as gavetas do arquiv
 4. Defina o nome que aparecerá para o público e a ordem de exibição.
 5. Salve.
 
+<figure><img src="../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/Filter1.gif" alt=""><figcaption></figcaption></figure>
+
 ## Tipos de filtro e quando usar cada um
 
-| Tipo de filtro | Adequado para | Comportamento |
-| --- | --- | --- |
-| Lista de seleção / Caixas de seleção | Taxonomias e listas de opções | Exibe os valores disponíveis para marcar |
-| Busca por texto | Texto simples e texto longo | Campo aberto para digitação de termo |
-| Intervalo numérico | Metadados numéricos | Define valor mínimo e máximo |
-| Intervalo de datas | Metadados de data | Define período inicial e final |
-| Autocompletar | Vocabulários extensos e relacionamentos | Sugere valores conforme a digitação |
+| Tipo de filtro                       | Adequado para                           | Comportamento                            |
+| ------------------------------------ | --------------------------------------- | ---------------------------------------- |
+| Lista de seleção / Caixas de seleção | Taxonomias e listas de opções           | Exibe os valores disponíveis para marcar |
+| Busca por texto                      | Texto simples e texto longo             | Campo aberto para digitação de termo     |
+| Intervalo numérico                   | Metadados numéricos                     | Define valor mínimo e máximo             |
+| Intervalo de datas                   | Metadados de data                       | Define período inicial e final           |
+| Autocompletar                        | Vocabulários extensos e relacionamentos | Sugere valores conforme a digitação      |
 
 {% hint style="success" %}
 **Menos é mais**
