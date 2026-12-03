@@ -20,3 +20,4 @@ Cadastro, edição e movimentação de dados do acervo, e manutenção do conte�
 * [9. Como criar e editar um Post](09-editar-post.md)
 * [10. Como configurar o tema (Blocksy, layouts e padrões)](10-configurar-tema.md)
 * [11. Como atualizar e configurar plugins](11-gerenciar-plugins.md)
+* [12. Como editar as categorias e tags dos posts](12-editar-categorias-e-tags.md)

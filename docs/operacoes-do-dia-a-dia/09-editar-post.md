@@ -32,13 +32,7 @@ A **Edição rápida** (ao passar o mouse sobre o título, na lista) permite mud
 
 ## Gerenciar categorias e tags
 
-As categorias e tags dos posts ficam em **Posts > Categorias** e **Posts > Tags**.
-
-| Ação                   | Como fazer                                                                                                  |
-| ---------------------- | ----------------------------------------------------------------------------------------------------------- |
-| Criar categoria        | Preencha nome, slug, categoria ascendente (opcional) e descrição, e clique em **Adicionar nova categoria**. |
-| Renomear               | Passe o mouse sobre a categoria e clique em **Editar** ou **Edição rápida**.                                |
-| Excluir                | **Excluir** na linha da categoria. Os posts dela passam para a categoria padrão; não são apagados.          |
+As categorias e tags dos posts ficam em **Posts > Categorias** e **Posts > Tags**. O passo a passo completo para criar, renomear, excluir, juntar categorias e aplicá-las a vários posts de uma vez está em [12. Como editar as categorias e tags dos posts](12-editar-categorias-e-tags.md).
 
 {% hint style="success" %}
 **Poucas categorias, bem definidas**

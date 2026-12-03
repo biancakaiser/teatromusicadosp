@@ -64,7 +64,8 @@ As configurações de cada plugin ficam em um destes lugares:
 
 | Onde procurar                                         | Exemplo                                                     |
 | ----------------------------------------------------- | ----------------------------------------------------------- |
-| Item próprio no menu lateral                          | **Tainacan**, **Blocksy**                                   |
+| Item próprio no menu lateral                          | **Tainacan**, **Blocksy**, **Espetáculos** (ver [Primeiros passos › 5](../primeiros-passos/05-configuracoes-espetaculos.md)) |
+| Personalizador do tema                                | **Aparência > Personalizar** (Tainacan Support for Blocksy) |
 | Subitem de Configurações, Ferramentas ou Aparência    | Configurações > (nome do plugin)                            |
 | Link **Configurações** na linha do plugin             | Plugins > Plugins instalados > (plugin) > Configurações     |
 
@@ -84,5 +85,5 @@ Para configurar:
 {% hint style="danger" %}
 **Nunca desative nem exclua**
 
-O **Tainacan** (o acervo sai do ar e seus dados podem ser perdidos) e o **Blocksy Companion** (partes do visual e das extensões do tema deixam de funcionar).
+O **Tainacan** (o acervo sai do ar e seus dados podem ser perdidos), o **Blocksy Companion** (partes do visual e das extensões do tema deixam de funcionar), o **Tainacan Support for Blocksy** (coleções e itens perdem o visual do site) e o **Customizations - Teatro Musicado SP** (saem do ar a Lista de Espetáculos, o bloco “Como citar” e a numeração automática dos itens).
 {% endhint %}
