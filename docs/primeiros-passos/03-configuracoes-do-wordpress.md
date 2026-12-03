@@ -12,15 +12,15 @@ As configurações afetam o site inteiro, e algumas delas podem até tirar o sit
 
 ## As telas do menu Configurações
 
-| Tela               | O que controla                                                                                                         |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------- |
-| Geral              | Título e descrição do site, endereço do WordPress e do site, e-mail de administração, idioma, fuso horário e formato de data. |
-| Escrita            | Categoria padrão dos posts e formato padrão de publicação.                                                             |
-| Leitura            | O que aparece na página inicial (uma página fixa ou a lista de posts), quantos posts por página e se o site pode ser indexado por buscadores. |
-| Discussão          | Comentários: se são permitidos, se precisam de aprovação e como são moderados.                                         |
-| Mídia              | Os tamanhos em que o WordPress recorta automaticamente as imagens enviadas.                                            |
-| Links permanentes  | O formato dos endereços das páginas e posts (por exemplo, `/sobre/` ou `/2026/08/nome-do-post/`).                      |
-| Privacidade        | Qual página do site é a Política de Privacidade.                                                                       |
+| Tela              | O que controla                                                                                                                                |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Geral             | Título e descrição do site, endereço do WordPress e do site, e-mail de administração, idioma, fuso horário e formato de data.                 |
+| Escrita           | Categoria padrão dos posts e formato padrão de publicação.                                                                                    |
+| Leitura           | O que aparece na página inicial (uma página fixa ou a lista de posts), quantos posts por página e se o site pode ser indexado por buscadores. |
+| Discussão         | Comentários: se são permitidos, se precisam de aprovação e como são moderados.                                                                |
+| Mídia             | Os tamanhos em que o WordPress recorta automaticamente as imagens enviadas.                                                                   |
+| Links permanentes | O formato dos endereços das páginas e posts (por exemplo, `/sobre/` ou `/2026/08/nome-do-post/`).                                             |
+| Privacidade       | Qual página do site é a Política de Privacidade.                                                                                              |
 
 Plugins também podem acrescentar telas a esse menu. Quando um plugin novo é instalado, é comum que suas opções apareçam aqui, como um subitem de Configurações.
 
@@ -40,16 +40,18 @@ Os campos “Endereço do WordPress (URL)” e “Endereço do site (URL)” def
 
 ## Outras áreas de configuração do site
 
-Além do menu Configurações, há outras áreas do painel que mudam o comportamento do site inteiro:
+Além do menu Configurações, há outras áreas do painel que mudam o comportamento do site:
 
-| Menu       | O que contém                                                                                               | Saiba mais                                                                 |
-| ---------- | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| Aparência  | Tema, Personalizador, menus, widgets e padrões de bloco.                                                   | [Conceitos básicos › 8. O que é um Tema](../conceitos-basicos/08-tema.md)  |
-| Blocksy    | Painel do tema Blocksy e suas extensões (criado pelo plugin Blocksy Companion).                            | [Operações › 10. Como configurar o tema](../operacoes-do-dia-a-dia/10-configurar-tema.md) |
-| Plugins    | Os plugins instalados, suas atualizações e o acesso às suas configurações.                                 | [Conceitos básicos › 9. O que é um Plugin](../conceitos-basicos/09-plugin.md) |
-| Usuários   | As pessoas com acesso ao painel e o que cada uma pode fazer (funções: Administrador, Editor, Autor etc.).  | —                                                                          |
-| Ferramentas| Importação e exportação de conteúdo do WordPress, e a tela Saúde do site, que aponta problemas técnicos.   | —                                                                          |
-| Tainacan   | As configurações do acervo, que são independentes das configurações do WordPress.                          | [4. Onde ficam as coleções, itens e demais configurações do Tainacan](04-onde-fica-o-tainacan.md) |
+| Menu        | O que contém                                                                                              | Saiba mais                                                                                        |
+| ----------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| Blocksy     | Painel do tema Blocksy e suas extensões (criado pelo plugin Blocksy Companion).                           | [Operações › 10. Como configurar o tema](../operacoes-do-dia-a-dia/10-configurar-tema.md)         |
+| Stackable   |                                                                                                           |                                                                                                   |
+| Espetáculos | Configurações customizadas para o funcionamento da tabela de listagem de espetáculos                      |                                                                                                   |
+| Tainacan    | As configurações do acervo, que são independentes das configurações do WordPress.                         | [4. Onde ficam as coleções, itens e demais configurações do Tainacan](04-onde-fica-o-tainacan.md) |
+| Aparência   | Tema, Personalizador, menus, widgets e padrões de bloco.                                                  | [Conceitos básicos › 8. O que é um Tema](../conceitos-basicos/08-tema.md)                         |
+| Plugins     | Os plugins instalados, suas atualizações e o acesso às suas configurações.                                | [Conceitos básicos › 9. O que é um Plugin](../conceitos-basicos/09-plugin.md)                     |
+| Usuários    | As pessoas com acesso ao painel e o que cada uma pode fazer (funções: Administrador, Editor, Autor etc.). | —                                                                                                 |
+| Ferramentas | Importação e exportação de conteúdo do WordPress, e a tela Saúde do site, que aponta problemas técnicos.  | —                                                                                                 |
 
 {% hint style="info" %}
 **Configurações do WordPress × configurações do Tainacan**
