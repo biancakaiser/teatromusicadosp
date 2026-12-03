@@ -1,4 +1,4 @@
-# 8. Como listar os itens de uma coleção
+# 1. Como listar os itens de uma coleção
 
 1. Acesse Tainacan > Coleções no menu lateral.
 

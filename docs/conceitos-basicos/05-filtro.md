@@ -1,4 +1,4 @@
-# 7. O que é um Filtro
+# 5. O que é um Filtro
 
 Filtro é o instrumento de busca refinada do acervo. É o que aparece na lateral da página de uma coleção, permitindo estreitar a listagem: apenas os itens de determinado período, de determinado gênero, de determinado autor.
 

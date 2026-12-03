@@ -1,4 +1,4 @@
-# 6. O que é um Metadado
+# 4. O que é um Metadado
 
 Metadado é, literalmente, dado sobre o dado. É cada informação que descreve um item do acervo: o título, o autor, a data, o idioma, o local de origem. Se o item é uma peça teatral, os metadados são o que se pode afirmar sobre ela de maneira estruturada.
 
@@ -8,7 +8,7 @@ A diferença entre um metadado e uma anotação livre está justamente na padron
 
 ## Onde os metadados são configurados
 
-Como visto na seção anterior, metadados existem em dois níveis. Para criar ou editar um metadado de coleção, entre na coleção e acesse a seção Metadados. Para um metadado que valha para todo o acervo, use a seção Metadados a partir do Repositório.
+Como visto em [Primeiros passos › 4. Onde ficam as coleções, itens e demais configurações do Tainacan](../primeiros-passos/04-onde-fica-o-tainacan.md), metadados existem em dois níveis. Para criar ou editar um metadado de coleção, entre na coleção e acesse a seção Metadados. Para um metadado que valha para todo o acervo, use a seção Metadados a partir do Repositório.
 
 1. Acesse a coleção (ou o repositório) e clique em Metadados.
 2. A tela mostra, de um lado, os metadados já configurados e, de outro, a lista de tipos disponíveis para adicionar.
@@ -39,7 +39,7 @@ Vale investir tempo nele. Uma descrição como “Informe a data de estreia no f
 
 O Tainacan oferece diversos tipos de metadado — texto simples, texto longo, numérico, data, usuário, composto, entre outros. As seções a seguir detalham os tipos que exigem mais atenção no dia a dia deste acervo.
 
-## 6.1. Metadado de Texto e Texto Longo
+## 4.1. Metadado de Texto e Texto Longo
 
 Os metadados de **Texto Simples** e **Texto Longo** são os campos de digitação livre do Tainacan. A diferença entre eles está na extensão do conteúdo esperado: Texto Simples destina-se a informações curtas, de uma linha — um nome, um código, uma referência; Texto Longo destina-se a conteúdos extensos, com vários parágrafos — resumos, descrições analíticas, transcrições.
 
@@ -140,7 +140,7 @@ A formatação fica assim no site:
 Reserve as tags para o que a estrutura do texto realmente exige — uma lista de personagens, um termo em itálico, uma nota sobrescrita. Formatação aplicada de maneira irregular entre registros dificulta a leitura comparada e a padronização posterior do acervo.
 {% endhint %}
 
-## 6.2. Metadado de Relacionamento
+## 4.2. Metadado de Relacionamento
 
 O metadado de Relacionamento cria uma ligação entre itens de coleções diferentes. Em vez de digitar um texto, quem cadastra escolhe um item já existente em outra coleção.
 
@@ -172,7 +172,7 @@ No formulário do item, o campo de Relacionamento funciona como uma busca: digit
 
 <figure><img src="../.gitbook/assets/Relation.gif" alt=""><figcaption></figcaption></figure>
 
-## 6.3. Metadado de Taxonomia
+## 4.3. Metadado de Taxonomia
 
 O metadado de Taxonomia conecta o item a uma lista de termos controlados — um vocabulário previamente definido pela instituição. Em vez de digitar livremente, quem cadastra escolhe entre os termos disponíveis.
 
@@ -191,7 +191,7 @@ Apenas o contexto Função em Membros de Companhia, apesar de conceitualmente se
 
 ### Como configurar
 
-1. A taxonomia precisa existir antes. Se ainda não existe, crie-a primeiro (ver [seção 5](11-taxonomias.md)).
+1. A taxonomia precisa existir antes. Se ainda não existe, crie-a primeiro (ver [3. O que são Taxonomias](03-taxonomias.md)).
 2. Na seção Metadados da coleção, adicione um metadado do tipo Taxonomia.
 3. Escolha, na lista, qual taxonomia será usada.
 4. Defina se aceita múltiplos termos por item.
@@ -211,7 +211,7 @@ No formulário do item, o campo de Taxonomia funciona como uma busca: digite as 
 Habilitar essa opção acelera o trabalho, mas abre espaço para duplicações e variações de grafia — “Drama”, “drama” e “Dramático” convivendo no mesmo vocabulário. Em acervos com várias pessoas cadastrando, o recomendável é manter desativado e centralizar a criação de termos em quem coordena.
 {% endhint %}
 
-## 6.4. Metadado de Caixa de Seleção
+## 4.4. Metadado de Caixa de Seleção
 
 O metadado de Caixa de Seleção — também chamado de Lista de Seleção — oferece um conjunto fixo e curto de opções, definidas na própria configuração do metadado. Funciona como uma taxonomia simplificada: as opções são padronizadas, mas não geram termos clicáveis nem hierarquia, e existem apenas dentro daquele metadado.
 

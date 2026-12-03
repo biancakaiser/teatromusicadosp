@@ -1,4 +1,4 @@
-# 14. Como exportar os itens de uma coleção
+# 7. Como exportar os itens de uma coleção
 
 A exportação gera um arquivo com os dados dos itens, normalmente em formato CSV — o formato de planilha que pode ser aberto no Excel, no LibreOffice ou no Google Planilhas.
 

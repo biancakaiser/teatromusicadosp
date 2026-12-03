@@ -37,12 +37,12 @@ Na própria tela de login existe o link “Perdeu a senha?”. Ao clicar, o sist
 
 Depois do login, a tela se divide em duas áreas principais. À esquerda fica o menu lateral escuro, com todos os recursos do WordPress e do Tainacan. À direita fica a área de conteúdo, que muda conforme o item selecionado no menu.
 
-No menu lateral, os itens nativos do WordPress (Posts, Mídia, Páginas, Comentários, Aparência, Plugins, Usuários, Ferramentas, Configurações) dizem respeito ao site como publicação. O item Tainacan é a porta de entrada para tudo que se refere ao acervo.
+No menu lateral, os itens nativos do WordPress (Posts, Mídia, Páginas, Comentários, Aparência, Plugins, Usuários, Ferramentas, Configurações) dizem respeito ao site como publicação. O item Tainacan é a porta de entrada para tudo que se refere ao acervo (ver [2. Qual a diferença entre WordPress e Tainacan](02-wordpress-e-tainacan.md)).
 
 {% hint style="warning" %}
 **Atenção**
 
-Evite alterar itens em Plugins, Aparência e Configurações sem falar com a equipe técnica. São áreas que afetam o funcionamento do site inteiro, e não apenas os dados do acervo.
+Evite alterar itens em Plugins, Aparência e Configurações sem falar com a equipe técnica. São áreas que afetam o funcionamento do site inteiro, e não apenas os dados do acervo. Para entender o que cada uma faz antes de mexer, veja [3. Onde ficam as configurações do WordPress](03-configuracoes-do-wordpress.md).
 {% endhint %}
 
 <figure><img src="../.gitbook/assets/screencapture-wp-teatromusicadosp-com-br-wp-admin-2026-08-28-17_03_46.png" alt=""><figcaption></figcaption></figure>

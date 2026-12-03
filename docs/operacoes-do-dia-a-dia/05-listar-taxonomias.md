@@ -1,4 +1,4 @@
-# 12. Como listar as taxonomias
+# 5. Como listar as taxonomias
 
 1. No menu lateral, acesse Tainacan.
 2. Clique em Taxonomias.

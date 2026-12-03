@@ -1,4 +1,4 @@
-# 5. O que é uma Coleção
+# 1. O que é uma Coleção
 
 Coleção é o agrupamento que reúne itens de mesma natureza, com a mesma estrutura de descrição. É o armário do arquivo: tudo que está dentro dele é descrito pelo mesmo modelo de etiqueta.
 
@@ -12,8 +12,8 @@ O critério para decidir se algo deve ser uma coleção nova ou fazer parte de u
 2. Informe o nome e a descrição da coleção.
 3. Defina o status: Rascunho enquanto estiver em construção, Publicado quando puder ir ao ar, Privado se deve ficar restrito à equipe.
 4. Salve para prosseguir.
-5. Configure os metadados da coleção (seção 3).
-6. Configure os filtros (seção 4).
+5. Configure os metadados da coleção (ver [4. O que é um Metadado](04-metadado.md)).
+6. Configure os filtros (ver [5. O que é um Filtro](05-filtro.md)).
 7. Ajuste as opções de exibição — modo de visualização padrão, ordenação e quais metadados aparecem na listagem.
 
 {% hint style="warning" %}

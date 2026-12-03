@@ -1,4 +1,4 @@
-# 9. Como inserir um novo item a uma coleção
+# 2. Como inserir um novo item a uma coleção
 
 1.  Acesse a coleção onde o item deve ser criado.<br>
 
@@ -9,8 +9,8 @@
 3.  Preencha os metadados do formulário. Os campos obrigatórios são sinalizados e impedem o salvamento enquanto estiverem vazios.<br>
 
     <figure><img src="../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
-4. Adicione imagens ou anexos, se houver (ver seção 10).
-5. Ajuste a miniatura, se necessário (ver seção 11).
+4. Adicione imagens ou anexos, se houver (ver [3. Como adicionar uma imagem/anexo](03-adicionar-imagem.md)).
+5. Ajuste a miniatura, se necessário (ver [4. Como editar a thumbnail](04-editar-thumbnail.md)).
 6. Escolha o status: mantenha Rascunho enquanto revisa; mude para Publicado quando estiver conferido.
 7. Salve.
 
@@ -34,5 +34,5 @@ Formulários longos e sessões que expiram não combinam. Em cadastros extensos,
 {% hint style="info" %}
 **Cadastro em volume**
 
-Para inserir muitos itens de uma vez, o caminho não é o formulário, e sim o importador CSV (seção 15). O formulário é adequado para inclusões pontuais e para a revisão fina de registros.
+Para inserir muitos itens de uma vez, o caminho não é o formulário, e sim o importador CSV, disponível em Tainacan > Importadores. O formulário é adequado para inclusões pontuais e para a revisão fina de registros.
 {% endhint %}

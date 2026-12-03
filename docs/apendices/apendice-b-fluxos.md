@@ -15,3 +15,19 @@ Tainacan > Coleções > \[coleção] > Filtros > escolher o metadado de base > e
 ## Exportar para revisão
 
 Tainacan > Exportadores > CSV > escolher a coleção > selecionar metadados > exportar > baixar o arquivo > abrir na planilha.
+
+## Editar uma página
+
+Páginas > Todas as páginas > \[página] > editar blocos > conferir em Visualizar > Atualizar.
+
+## Publicar um post
+
+Posts > Adicionar novo post > título e conteúdo > categoria, tags, imagem destacada e resumo > Salvar rascunho > Visualizar > Publicar.
+
+## Ajustar a aparência do site
+
+Aparência > Personalizar > \[painel do Blocksy] > alterar opções > conferir na pré-visualização (computador, tablet, celular) > Publicar.
+
+## Atualizar um plugin
+
+Confirmar backup > Plugins > Plugins instalados > Ver detalhes da versão > Atualizar agora > conferir o site e o Tainacan.

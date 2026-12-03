@@ -1,4 +1,4 @@
-# 11. Como editar a thumbnail
+# 4. Como editar a thumbnail
 
 A thumbnail — ou miniatura — é a imagem que representa o item nas listagens, nas buscas e nos destaques do site. É o primeiro contato visual do público com o registro, e por isso merece atenção.
 

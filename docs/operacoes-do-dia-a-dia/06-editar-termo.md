@@ -1,4 +1,4 @@
-# 13. Como editar um termo de Taxonomia
+# 6. Como editar um termo de Taxonomia
 
 1. Acesse Tainacan > Taxonomias.
 2. Clique sobre a taxonomia que contém o termo.

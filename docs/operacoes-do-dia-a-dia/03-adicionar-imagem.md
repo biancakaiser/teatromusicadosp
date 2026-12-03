@@ -2,7 +2,7 @@
 description: Documento, Anexos e as imagens da ficha
 ---
 
-# 10. Como adicionar uma imagem/anexo
+# 3. Como adicionar uma imagem/anexo
 
 Todo item tem um **Documento** e pode ter **Anexos**. A distinção não é de importância, e sim de função e de quantidade.
 
@@ -47,7 +47,7 @@ Antes de adicionar qualquer anexo ou imagem, lembre-se de abrir o item em modo d
 
 <figure><img src="../.gitbook/assets/EditItem.gif" alt=""><figcaption></figcaption></figure>
 
-### 10.1. Adicionando um DOCUMENT
+### 3.1. Adicionando um DOCUMENT
 
 1. Localize a área de Document no formulário.&#x20;
 2. Clique em "File" para imagem, ou escolha outras opções para demais arquivos.
@@ -58,7 +58,7 @@ Antes de adicionar qualquer anexo ou imagem, lembre-se de abrir o item em modo d
 
 <figure><img src="../.gitbook/assets/Imagem1.gif" alt=""><figcaption></figcaption></figure>
 
-### 10.2. Adicionando um ATTACHMENT
+### 3.2. Adicionando um ATTACHMENT
 
 1. Localize a área de Attachments no formulário.&#x20;
 2. Clique em "add or update".
@@ -78,7 +78,7 @@ Um arquivo chamado IMG\_20240513\_0042.jpg não diz nada a quem consulta o acerv
 {% hint style="info" %}
 **Se a miniatura precisar ser outra**
 
-A miniatura gerada a partir do Documento pode ser substituída a qualquer momento, inclusive por um dos Anexos do próprio item. O procedimento está descrito na seção 11.
+A miniatura gerada a partir do Documento pode ser substituída a qualquer momento, inclusive por um dos Anexos do próprio item. O procedimento está descrito em [4. Como editar a thumbnail](04-editar-thumbnail.md).
 {% endhint %}
 
 | Boa prática                                                                       | Motivo                                               |

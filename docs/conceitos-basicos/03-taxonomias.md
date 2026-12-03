@@ -1,4 +1,4 @@
-# 5. O que são Taxonomias
+# 3. O que são Taxonomias
 
 Taxonomia é um vocabulário controlado: uma lista de termos padronizados, definida pela instituição, usada para classificar os itens do acervo. A palavra vem do grego táxis (ordenação) e nomos (lei) — literalmente, a lei da ordenação.
 
@@ -27,11 +27,11 @@ Vale separar os dois conceitos, porque são gerenciados em telas diferentes. A t
 {% hint style="info" %}
 **Para usar a taxonomia é preciso um metadado**
 
-Criar a taxonomia não a torna disponível no formulário de cadastro. É necessário, em seguida, criar na coleção um metadado do tipo Taxonomia apontando para ela (ver seção 3.2). A taxonomia é o vocabulário; o metadado é o campo que o utiliza.
+Criar a taxonomia não a torna disponível no formulário de cadastro. É necessário, em seguida, criar na coleção um metadado do tipo Taxonomia apontando para ela (ver [4.3. Metadado de Taxonomia](04-metadado.md)). A taxonomia é o vocabulário; o metadado é o campo que o utiliza.
 {% endhint %}
 
 {% hint style="success" %}
 **Importação de termos**
 
-Vocabulários extensos não precisam ser digitados um a um. O Tainacan permite importar termos por planilha, pela seção Importadores — o mesmo caminho descrito na seção 15.
+Vocabulários extensos não precisam ser digitados um a um. O Tainacan permite importar termos por planilha, pela área Tainacan > Importadores — o mesmo caminho usado para importar itens em massa.
 {% endhint %}
