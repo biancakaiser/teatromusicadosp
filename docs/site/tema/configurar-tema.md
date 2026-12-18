@@ -1,6 +1,6 @@
-# 10. Como configurar o tema (Blocksy, layouts e padrões)
+# Como configurar o tema (Blocksy, layouts e padrões)
 
-Os conceitos de tema, Personalizador, layout e padrão de bloco estão em [Conceitos básicos › 8. O que é um Tema](../conceitos-basicos/08-tema.md). Esta seção mostra onde cada configuração fica e como alterá-la com segurança.
+Os conceitos de tema, Personalizador, layout e padrão de bloco estão em [O que é um Tema](README.md). Esta página mostra onde cada configuração fica e como alterá-la com segurança.
 
 {% hint style="warning" %}
 **Atenção**
@@ -79,7 +79,7 @@ Ative apenas extensões que tenham uso definido no projeto, e confira o site dep
 1. Em uma página, selecione o bloco ou o grupo de blocos que deve virar padrão. (Para selecionar vários, clique no primeiro e, com Shift pressionado, no último; ou agrupe-os antes em um bloco **Grupo**.)
 2. Nos três pontos (⋮) da barra de ferramentas, clique em **Criar padrão**.
 3. Dê um nome descritivo (ex.: “Chamada para coleção”) e escolha uma categoria.
-4. Defina se o padrão será **sincronizado** ou não (ver tabela em [O que é um Tema](../conceitos-basicos/08-tema.md)).
+4. Defina se o padrão será **sincronizado** ou não (ver tabela em [O que é um Tema](README.md)).
 5. Clique em **Adicionar**.
 
 ### Gerenciar os padrões

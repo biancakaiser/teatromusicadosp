@@ -1,11 +1,11 @@
-# 12. Como editar as categorias e tags dos posts
+# Como editar as categorias e tags dos posts
 
-Categorias e tags organizam os **posts** do site (notícias, avisos, eventos). O que são e para que servem está em [Conceitos básicos › 7. O que é um Post](../conceitos-basicos/07-post.md); como criar e editar um post, em [9. Como criar e editar um Post](09-editar-post.md).
+Categorias e tags organizam os **posts** do site (notícias, avisos, eventos). O que são e para que servem está em [O que é um Post](README.md); como criar e editar um post, em [Como criar e editar um Post](editar-post.md).
 
 {% hint style="info" %}
 **Só para posts**
 
-Esta página trata das categorias e tags do WordPress, que valem apenas para os posts. Os termos que classificam os itens do acervo (gênero, nacionalidade, idioma etc.) são taxonomias do Tainacan e são editados em outro lugar (ver [6. Como editar um termo de Taxonomia](06-editar-termo.md)).
+Esta página trata das categorias e tags do WordPress, que valem apenas para os posts. Os termos que classificam os itens do acervo (gênero, nacionalidade, idioma etc.) são taxonomias do Tainacan e são editados em outro lugar (ver [Como editar um termo de Taxonomia](../../acervo/taxonomias/editar-termo.md)).
 {% endhint %}
 
 ## Categoria ou tag?
@@ -104,7 +104,7 @@ Os posts ficam só na categoria nova. Lembre de atualizar os menus que apontavam
 
 * **Na página de cada categoria e tag.** O WordPress cria automaticamente uma página com todos os posts de cada categoria (`/category/slug/`) e de cada tag (`/tag/slug/`). O link **Ver**, na linha da categoria ou da tag, abre essa página.
 * **Nos menus.** Uma categoria pode virar item de menu em **Aparência > Menus**, na caixa **Categorias**. Se a caixa **Tags** não aparecer, ative-a em **Opções de tela**, no topo da tela.
-* **Nos cartões e nas páginas dos posts**, conforme o layout definido no tema (ver [10. Como configurar o tema](10-configurar-tema.md)).
+* **Nos cartões e nas páginas dos posts**, conforme o layout definido no tema (ver [Como configurar o tema](../tema/configurar-tema.md)).
 
 {% hint style="success" %}
 **Boas práticas**

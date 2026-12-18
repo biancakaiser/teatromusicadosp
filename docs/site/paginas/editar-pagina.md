@@ -1,6 +1,6 @@
-# 8. Como criar e editar uma Página
+# Como criar e editar uma Página
 
-Antes de começar, vale rever o que é uma página e quando usá-la em vez de um post ou de um item do acervo (ver [Conceitos básicos › 6. O que é uma Página](../conceitos-basicos/06-pagina.md)).
+Antes de começar, vale rever o que é uma página e quando usá-la em vez de um post ou de um item do acervo (ver [O que é uma Página](README.md)).
 
 ## Encontrar uma página existente
 
@@ -30,7 +30,7 @@ O editor mostra a página como ela ficará no site. Cada elemento é um bloco.
 | Ação                        | Como fazer                                                                                              |
 | --------------------------- | ------------------------------------------------------------------------------------------------------- |
 | Inserir um bloco            | Clique no botão **+** (no topo ou entre blocos) e escolha o tipo; ou digite `/` em uma linha vazia e o nome do bloco (ex.: `/imagem`). |
-| Inserir um padrão pronto    | No botão **+**, abra a aba **Padrões** e escolha um (ver [10. Como configurar o tema](10-configurar-tema.md)). |
+| Inserir um padrão pronto    | No botão **+**, abra a aba **Padrões** e escolha um (ver [Como configurar o tema](../tema/configurar-tema.md)). |
 | Mover um bloco              | Use as setas ou a alça de arrastar na barra de ferramentas que aparece sobre o bloco selecionado.       |
 | Configurar um bloco         | Selecione o bloco e use o painel à direita, aba **Bloco** (cores, tamanhos, espaçamentos, links).       |
 | Duplicar ou remover         | Nos três pontos (⋮) da barra de ferramentas do bloco.                                                   |

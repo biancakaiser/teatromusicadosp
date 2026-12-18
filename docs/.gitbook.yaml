@@ -1,0 +1,41 @@
+root: ./
+
+structure:
+  readme: README.md
+  summary: SUMMARY.md
+
+# Endereços da estrutura anterior (por tipo de página) para a atual (por assunto)
+redirects:
+  apendices: referencia/glossario.md
+  apendices/apendice-a-glossario: referencia/glossario.md
+  apendices/apendice-b-fluxos: referencia/fluxos.md
+  apendices/apendice-c-boas-praticas: referencia/boas-praticas.md
+  conceitos-basicos: README.md
+  conceitos-basicos/01-colecao: acervo/itens/o-que-e-uma-colecao.md
+  conceitos-basicos/02-item: acervo/itens/README.md
+  conceitos-basicos/03-taxonomias: acervo/taxonomias/README.md
+  conceitos-basicos/04-metadado: acervo/metadados/README.md
+  conceitos-basicos/05-filtro: acervo/filtros/README.md
+  conceitos-basicos/06-pagina: site/paginas/README.md
+  conceitos-basicos/07-post: site/posts/README.md
+  conceitos-basicos/08-tema: site/tema/README.md
+  conceitos-basicos/09-plugin: site/plugins/README.md
+  operacoes-do-dia-a-dia: README.md
+  operacoes-do-dia-a-dia/01-listar-itens: acervo/itens/listar-itens.md
+  operacoes-do-dia-a-dia/02-inserir-item: acervo/itens/inserir-item.md
+  operacoes-do-dia-a-dia/03-adicionar-imagem: acervo/itens/imagem-e-anexos.md
+  operacoes-do-dia-a-dia/04-editar-thumbnail: acervo/itens/thumbnail.md
+  operacoes-do-dia-a-dia/05-listar-taxonomias: acervo/taxonomias/listar-taxonomias.md
+  operacoes-do-dia-a-dia/06-editar-termo: acervo/taxonomias/editar-termo.md
+  operacoes-do-dia-a-dia/07-exportar-itens: acervo/exportacao-e-importacao/exportar-itens.md
+  operacoes-do-dia-a-dia/08-editar-pagina: site/paginas/editar-pagina.md
+  operacoes-do-dia-a-dia/09-editar-post: site/posts/editar-post.md
+  operacoes-do-dia-a-dia/10-configurar-tema: site/tema/configurar-tema.md
+  operacoes-do-dia-a-dia/11-gerenciar-plugins: site/plugins/gerenciar-plugins.md
+  operacoes-do-dia-a-dia/12-editar-categorias-e-tags: site/posts/categorias-e-tags.md
+  primeiros-passos: comecar/login-administrativo.md
+  primeiros-passos/01-login-administrativo: comecar/login-administrativo.md
+  primeiros-passos/02-wordpress-e-tainacan: comecar/wordpress-e-tainacan.md
+  primeiros-passos/03-configuracoes-do-wordpress: site/configuracoes-do-wordpress.md
+  primeiros-passos/04-onde-fica-o-tainacan: acervo/onde-fica-o-tainacan.md
+  primeiros-passos/05-configuracoes-espetaculos: acervo/configuracoes-espetaculos.md

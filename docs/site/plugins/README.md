@@ -1,4 +1,4 @@
-# 9. O que é um Plugin
+# O que é um Plugin
 
 Plugin é uma extensão que **acrescenta funcionalidades** ao WordPress. O WordPress, sozinho, sabe publicar páginas e posts; todo o resto — gestão de acervo, formulários de contato, cópias de segurança, otimização para buscadores — vem de plugins.
 
@@ -9,7 +9,7 @@ Na analogia do museu, os plugins são os serviços contratados para o prédio: o
 | Plugin                                 | Estado  | Função no projeto                                                                                                                                         |
 | -------------------------------------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Tainacan                               | Ativo   | **Estrutural.** Todo o sistema de acervo: coleções, itens, metadados, taxonomias, filtros, importação e exportação.                                        |
-| Blocksy Companion                      | Ativo   | **Estrutural.** Complemento do tema Blocksy, com extensões e recursos adicionais (ver [8. O que é um Tema](08-tema.md)).                                  |
+| Blocksy Companion                      | Ativo   | **Estrutural.** Complemento do tema Blocksy, com extensões e recursos adicionais (ver [O que é um Tema](../tema/README.md)).                                  |
 | Tainacan Support for Blocksy           | Ativo   | Faz a ponte entre o Tainacan e o tema: dá às páginas de coleções e itens o visual do site. Em **Aparência > Personalizar** define, entre outras coisas, como os itens relacionados são exibidos em cada coleção e quantos aparecem. |
 | Customizations - Teatro Musicado SP    | Ativo   | Plugin feito para este projeto. Cria a Lista de Espetáculos, o bloco “Como citar”, o metadado Slug/ID e ajusta a exibição dos itens relacionados (ver abaixo). |
 | Stackable – Gutenberg Blocks           | Ativo   | Acrescenta blocos extras ao editor de páginas e posts (colunas, cartões, abas, ícones etc.), usados na montagem das páginas institucionais.                 |
@@ -26,7 +26,7 @@ Diferente dos demais, que são plugins prontos e usados por milhares de sites, e
 * cria o metadado **Slug/ID**, que numera automaticamente os itens novos e forma o endereço de cada página de item;
 * organiza a exibição dos **itens relacionados** nas páginas de Pessoa, Peça e Companhia.
 
-Suas configurações ficam no item **Espetáculos** do menu lateral. O passo a passo está em [Primeiros passos › 5. Onde ficam as configurações de Espetáculos](../primeiros-passos/05-configuracoes-espetaculos.md).
+Suas configurações ficam no item **Espetáculos** do menu lateral. O passo a passo está em [Onde ficam as configurações de Espetáculos](../../acervo/configuracoes-espetaculos.md).
 
 ## Onde os plugins ficam
 
@@ -59,7 +59,7 @@ Desativar o Tainacan tira o acervo do ar imediatamente. Excluí-lo pode apagar a
 
 ## Por que manter os plugins atualizados
 
-As atualizações corrigem falhas de segurança, resolvem erros e acompanham as novas versões do WordPress. Um plugin desatualizado é a porta de entrada mais comum para ataques a sites WordPress. Por outro lado, uma atualização pode, eventualmente, mudar um comportamento ou entrar em conflito com outro plugin — por isso atualizar exige um procedimento cuidadoso (ver [Operações › 11. Como atualizar e configurar plugins](../operacoes-do-dia-a-dia/11-gerenciar-plugins.md)).
+As atualizações corrigem falhas de segurança, resolvem erros e acompanham as novas versões do WordPress. Um plugin desatualizado é a porta de entrada mais comum para ataques a sites WordPress. Por outro lado, uma atualização pode, eventualmente, mudar um comportamento ou entrar em conflito com outro plugin — por isso atualizar exige um procedimento cuidadoso (ver [Como atualizar e configurar plugins](gerenciar-plugins.md)).
 
 {% hint style="warning" %}
 **Instalar plugins novos**

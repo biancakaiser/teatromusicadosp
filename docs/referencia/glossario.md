@@ -1,4 +1,4 @@
-# Apêndice A — Glossário
+# Glossário
 
 | Termo | Definição resumida |
 | --- | --- |

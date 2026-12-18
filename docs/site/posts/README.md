@@ -1,4 +1,4 @@
-# 7. O que é um Post
+# O que é um Post
 
 Post é o tipo de conteúdo do WordPress usado para publicações **datadas**: notícias, avisos, relatos de atividades, divulgação de eventos e lançamentos. Cada post tem uma data de publicação e aparece automaticamente em listas ordenadas do mais recente para o mais antigo.
 
@@ -8,11 +8,11 @@ Na analogia do museu, os posts são o mural de avisos e o boletim de notícias: 
 
 * **Tem data.** A data de publicação define a posição do post nas listagens. Ela pode ser alterada ou agendada para o futuro.
 * **Entra em listas automaticamente.** Ao ser publicado, o post passa a aparecer na página de posts do site (o “blog” ou “notícias”), nas listas da categoria a que pertence e nos feeds RSS — sem que seja preciso incluí-lo em menu algum.
-* **É organizado por Categorias e Tags.** As categorias são as grandes seções (por exemplo, *Notícias*, *Eventos*, *Pesquisa*) e podem ter hierarquia; as tags são palavras-chave livres e mais específicas. Cada post tem pelo menos uma categoria (ver [Operações › 12. Como editar as categorias e tags dos posts](../operacoes-do-dia-a-dia/12-editar-categorias-e-tags.md)).
+* **É organizado por Categorias e Tags.** As categorias são as grandes seções (por exemplo, *Notícias*, *Eventos*, *Pesquisa*) e podem ter hierarquia; as tags são palavras-chave livres e mais específicas. Cada post tem pelo menos uma categoria (ver [Como editar as categorias e tags dos posts](categorias-e-tags.md)).
 * **Tem Imagem destacada e Resumo.** A imagem destacada é a imagem que representa o post nas listagens; o resumo é o texto curto exibido junto dela. Ambos são definidos no painel lateral do editor.
 * **É montado com blocos**, exatamente como as páginas.
 
-Os status e opções de visibilidade são os mesmos das páginas (ver [6. O que é uma Página](06-pagina.md)).
+Os status e opções de visibilidade são os mesmos das páginas (ver [O que é uma Página](../paginas/README.md)).
 
 ## Página × Post × Item do Tainacan
 

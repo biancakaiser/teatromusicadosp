@@ -1,4 +1,4 @@
-# 5. Onde ficam as configurações de Espetáculos
+# Onde ficam as configurações de Espetáculos
 
 Além do Tainacan, o site usa um plugin feito especialmente para o projeto: o **Customizations - Teatro Musicado SP**. Ele não aparece para o público com esse nome, mas é ele quem faz funcionar várias partes do acervo:
 
@@ -106,4 +106,4 @@ As demais funções do plugin — Slug/ID, modos de visualização dos itens rel
 Desativar o **Customizations - Teatro Musicado SP** em Plugins tira do ar a Lista de Espetáculos, o bloco “Como citar” e a numeração automática dos itens. Se o Tainacan estiver desativado, esta página continua acessível, mas apenas para leitura, com um aviso vermelho no topo.
 {% endhint %}
 
-Para saber mais sobre plugins em geral, veja [Conceitos básicos › 9. O que é um Plugin](../conceitos-basicos/09-plugin.md).
+Para saber mais sobre plugins em geral, veja [O que é um Plugin](../site/plugins/README.md).

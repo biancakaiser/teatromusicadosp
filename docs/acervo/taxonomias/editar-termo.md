@@ -1,4 +1,4 @@
-# 6. Como editar um termo de Taxonomia
+# Como editar um termo de Taxonomia
 
 1. Acesse Tainacan > Taxonomias.
 2. Clique sobre a taxonomia que contém o termo.
@@ -7,7 +7,7 @@
 5. Altere os campos desejados.
 6. Salve.
 
-<figure><img src="../.gitbook/assets/Taxonomy3 (1).gif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Taxonomy3 (1).gif" alt=""><figcaption></figcaption></figure>
 
 ## O que pode ser editado
 

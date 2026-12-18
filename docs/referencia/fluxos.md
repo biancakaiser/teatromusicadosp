@@ -1,4 +1,4 @@
-# Apêndice B — Fluxos de referência rápida
+# Fluxos de referência rápida
 
 ## Cadastrar um item novo
 
@@ -15,6 +15,10 @@ Tainacan > Coleções > \[coleção] > Filtros > escolher o metadado de base > e
 ## Exportar para revisão
 
 Tainacan > Exportadores > CSV > escolher a coleção > selecionar metadados > exportar > baixar o arquivo > abrir na planilha.
+
+## Importar itens por planilha
+
+Exportar a coleção como cópia e modelo > preencher a planilha, com Slug ID nos itens novos > Tainacan > Importadores > CSV > enviar o arquivo > escolher a coleção > Próximo > mapear as colunas > Executar > conferir em Atividades.
 
 ## Editar uma página
 

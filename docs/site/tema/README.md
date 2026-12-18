@@ -1,4 +1,4 @@
-# 8. O que é um Tema
+# O que é um Tema
 
 Tema é o conjunto de modelos e estilos que define **a aparência do site**: a disposição dos elementos na tela, as cores, as fontes, o cabeçalho, o rodapé, a barra lateral e a forma como as listas de conteúdo são exibidas. O tema não guarda conteúdo: textos, imagens e itens do acervo continuam os mesmos se o tema mudar; só muda a forma como são apresentados.
 
@@ -59,4 +59,4 @@ Um **padrão de bloco** é um conjunto de blocos já arrumado e estilizado, pron
 O tema (Personalizador) define a moldura: cabeçalho, rodapé, larguras, cores e fontes do site inteiro. Os blocos e padrões definem o miolo de cada página. Para mudar algo que aparece em todas as páginas, o caminho é o Personalizador; para mudar a diagramação de uma página específica, o caminho é o editor de blocos.
 {% endhint %}
 
-O passo a passo para usar o Personalizador, as extensões do Blocksy e os padrões de bloco está em [Operações › 10. Como configurar o tema](../operacoes-do-dia-a-dia/10-configurar-tema.md).
+O passo a passo para usar o Personalizador, as extensões do Blocksy e os padrões de bloco está em [Como configurar o tema](configurar-tema.md).

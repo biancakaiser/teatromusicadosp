@@ -2,7 +2,7 @@
 description: Documento, Anexos e as imagens da ficha
 ---
 
-# 3. Como adicionar uma imagem/anexo
+# Como adicionar uma imagem/anexo
 
 Todo item tem um **Documento** e pode ter **Anexos**. A distinção não é de importância, e sim de função e de quantidade.
 
@@ -45,20 +45,20 @@ Havendo várias imagens ou vários arquivos, o primeiro vai no Documento, é ele
 Antes de adicionar qualquer anexo ou imagem, lembre-se de abrir o item em modo de edição, pela listagem da coleção ou pela página do próprio item. Basta clicar em **Edit Item** ao final da página.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/EditItem.gif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/EditItem.gif" alt=""><figcaption></figcaption></figure>
 
-### 3.1. Adicionando um DOCUMENT
+### Adicionando um DOCUMENT
 
 1. Localize a área de Document no formulário.&#x20;
 2. Clique em "File" para imagem, ou escolha outras opções para demais arquivos.
 3. Envie um arquivo do seu computador ou escolha um arquivo já presente na Biblioteca.
 4. Preencha, quando disponível, o título e a descrição do anexo, são eles que identificam o arquivo para quem consulta.
-5. Se tiver mais itens, passe para o passo a passo 2. Attachments para os demais arquivos.
+5. Se tiver mais itens, siga o passo a passo [Adicionando um ATTACHMENT](#adicionando-um-attachment) para os demais arquivos.
 6. Salve o item.
 
-<figure><img src="../.gitbook/assets/Imagem1.gif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Imagem1.gif" alt=""><figcaption></figcaption></figure>
 
-### 3.2. Adicionando um ATTACHMENT
+### Adicionando um ATTACHMENT
 
 1. Localize a área de Attachments no formulário.&#x20;
 2. Clique em "add or update".
@@ -67,7 +67,7 @@ Antes de adicionar qualquer anexo ou imagem, lembre-se de abrir o item em modo d
 5. Repita para os demais arquivos.
 6. Salve o item.
 
-<figure><img src="../.gitbook/assets/Imagem2 (1).gif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Imagem2 (1).gif" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Nomeie os arquivos antes de enviar**
@@ -78,7 +78,7 @@ Um arquivo chamado IMG\_20240513\_0042.jpg não diz nada a quem consulta o acerv
 {% hint style="info" %}
 **Se a miniatura precisar ser outra**
 
-A miniatura gerada a partir do Documento pode ser substituída a qualquer momento, inclusive por um dos Anexos do próprio item. O procedimento está descrito em [4. Como editar a thumbnail](04-editar-thumbnail.md).
+A miniatura gerada a partir do Documento pode ser substituída a qualquer momento, inclusive por um dos Anexos do próprio item. O procedimento está descrito em [Como editar a thumbnail](thumbnail.md).
 {% endhint %}
 
 | Boa prática                                                                       | Motivo                                               |
@@ -95,4 +95,4 @@ O servidor define um tamanho máximo por arquivo. Se um envio falhar sem mensage
 
 Ao adicionar o item como imagem, ele irá aparecer no slideshow da página do item, basta clicar no link "**Item page on Website ->"** para abrir a página pública do item.
 
-<figure><img src="../.gitbook/assets/ItemLink.gif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ItemLink.gif" alt=""><figcaption></figcaption></figure>

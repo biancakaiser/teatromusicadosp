@@ -1,6 +1,6 @@
-# 11. Como atualizar e configurar plugins
+# Como atualizar e configurar plugins
 
-O que é um plugin e quais são estruturais para o projeto está em [Conceitos básicos › 9. O que é um Plugin](../conceitos-basicos/09-plugin.md).
+O que é um plugin e quais são estruturais para o projeto está em [O que é um Plugin](README.md).
 
 {% hint style="warning" %}
 **Atenção**
@@ -64,7 +64,7 @@ As configurações de cada plugin ficam em um destes lugares:
 
 | Onde procurar                                         | Exemplo                                                     |
 | ----------------------------------------------------- | ----------------------------------------------------------- |
-| Item próprio no menu lateral                          | **Tainacan**, **Blocksy**, **Espetáculos** (ver [Primeiros passos › 5](../primeiros-passos/05-configuracoes-espetaculos.md)) |
+| Item próprio no menu lateral                          | **Tainacan**, **Blocksy**, **Espetáculos** (ver [Onde ficam as configurações de Espetáculos](../../acervo/configuracoes-espetaculos.md)) |
 | Personalizador do tema                                | **Aparência > Personalizar** (Tainacan Support for Blocksy) |
 | Subitem de Configurações, Ferramentas ou Aparência    | Configurações > (nome do plugin)                            |
 | Link **Configurações** na linha do plugin             | Plugins > Plugins instalados > (plugin) > Configurações     |

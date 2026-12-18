@@ -1,4 +1,4 @@
-# Apêndice C — Boas práticas de cadastro
+# Boas práticas de cadastro
 
 * Cadastre primeiro as coleções que servem de referência (Pessoas, Companhias, Peças) e depois as que apontam para elas.
 * Use Rascunho enquanto o registro estiver incompleto e reserve Publicado para o que já foi conferido.

@@ -1,4 +1,4 @@
-# 3. Onde ficam as configurações do WordPress
+# Onde ficam as configurações do WordPress
 
 As configurações gerais do site ficam no item **Configurações**, no final do menu lateral do painel. Elas definem o comportamento do site como um todo: nome, endereço, idioma, qual página abre primeiro, como os endereços das páginas são formados, entre outros.
 
@@ -44,12 +44,12 @@ Além do menu Configurações, há outras áreas do painel que mudam o comportam
 
 | Menu        | O que contém                                                                                              | Saiba mais                                                                                        |
 | ----------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| Blocksy     | Painel do tema Blocksy e suas extensões (criado pelo plugin Blocksy Companion).                           | [Operações › 10. Como configurar o tema](../operacoes-do-dia-a-dia/10-configurar-tema.md)         |
-| Stackable   | Painel do plugin Stackable, que acrescenta blocos extras ao editor de páginas e posts. Em **Stackable > Configurações** escolhe-se quais blocos ficam disponíveis no editor. | [Conceitos básicos › 9. O que é um Plugin](../conceitos-basicos/09-plugin.md)                     |
-| Espetáculos | Configurações customizadas para o funcionamento da tabela de listagem de espetáculos                      | [5. Onde ficam as configurações de Espetáculos](05-configuracoes-espetaculos.md)                  |
-| Tainacan    | As configurações do acervo, que são independentes das configurações do WordPress.                         | [4. Onde ficam as coleções, itens e demais configurações do Tainacan](04-onde-fica-o-tainacan.md) |
-| Aparência   | Tema, Personalizador, menus, widgets e padrões de bloco.                                                  | [Conceitos básicos › 8. O que é um Tema](../conceitos-basicos/08-tema.md)                         |
-| Plugins     | Os plugins instalados, suas atualizações e o acesso às suas configurações.                                | [Conceitos básicos › 9. O que é um Plugin](../conceitos-basicos/09-plugin.md)                     |
+| Blocksy     | Painel do tema Blocksy e suas extensões (criado pelo plugin Blocksy Companion).                           | [Como configurar o tema](tema/configurar-tema.md)         |
+| Stackable   | Painel do plugin Stackable, que acrescenta blocos extras ao editor de páginas e posts. Em **Stackable > Configurações** escolhe-se quais blocos ficam disponíveis no editor. | [O que é um Plugin](plugins/README.md)                     |
+| Espetáculos | Configurações customizadas para o funcionamento da tabela de listagem de espetáculos                      | [Onde ficam as configurações de Espetáculos](../acervo/configuracoes-espetaculos.md)                  |
+| Tainacan    | As configurações do acervo, que são independentes das configurações do WordPress.                         | [Onde ficam as coleções, itens e demais configurações do Tainacan](../acervo/onde-fica-o-tainacan.md) |
+| Aparência   | Tema, Personalizador, menus, widgets e padrões de bloco.                                                  | [O que é um Tema](tema/README.md)                         |
+| Plugins     | Os plugins instalados, suas atualizações e o acesso às suas configurações.                                | [O que é um Plugin](plugins/README.md)                     |
 | Usuários    | As pessoas com acesso ao painel e o que cada uma pode fazer (funções: Administrador, Editor, Autor etc.). | —                                                                                                 |
 | Ferramentas | Importação e exportação de conteúdo do WordPress, e a tela Saúde do site, que aponta problemas técnicos.  | —                                                                                                 |
 

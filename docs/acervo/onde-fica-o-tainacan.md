@@ -1,4 +1,4 @@
-# 4. Onde ficam as coleções, itens e demais configurações do Tainacan
+# Onde ficam as coleções, itens e demais configurações do Tainacan
 
 O Tainacan concentra sua operação em uma área própria dentro do painel. No menu lateral do WordPress, localize a entrada Tainacan. Ao clicar, o sistema abre a interface administrativa do plugin, que tem navegação própria e ocupa a área principal da tela.
 
@@ -14,11 +14,11 @@ O menu interno do Tainacan apresenta, de modo geral, as seguintes seções:
 | ------------- | -------------------------------------------------------------------------------------------- |
 | Coleções      | A lista de todas as coleções do acervo. Ponto de partida para o trabalho diário de cadastro. |
 | Itens         | A visão de itens no nível do repositório, atravessando todas as coleções de uma vez.         |
-| Metadados     | Os metadados do repositório, que valem para todas as coleções (ver [Metadado](../conceitos-basicos/04-metadado.md)).               |
-| Filtros       | Os filtros do repositório, que valem para todas as coleções (ver [Filtro](../conceitos-basicos/05-filtro.md)).                 |
-| Taxonomias    | As listas de termos controlados, compartilhadas por todo o acervo (ver [Taxonomias](../conceitos-basicos/03-taxonomias.md)).            |
+| Metadados     | Os metadados do repositório, que valem para todas as coleções (ver [Metadado](metadados/README.md)).               |
+| Filtros       | Os filtros do repositório, que valem para todas as coleções (ver [Filtro](filtros/README.md)).                 |
+| Taxonomias    | As listas de termos controlados, compartilhadas por todo o acervo (ver [Taxonomias](taxonomias/README.md)).            |
 | Importadores  | Ferramentas de entrada de dados em massa, incluindo o importador CSV.         |
-| Exportadores  | Ferramentas de saída de dados, para gerar planilhas a partir do acervo (ver [Exportar itens](../operacoes-do-dia-a-dia/07-exportar-itens.md)).       |
+| Exportadores  | Ferramentas de saída de dados, para gerar planilhas a partir do acervo (ver [Exportar itens](exportacao-e-importacao/exportar-itens.md)).       |
 | Atividades    | O histórico de alterações: quem mudou o quê e quando.                                        |
 | Configurações | Opções gerais de comportamento do plugin.                                                    |
 

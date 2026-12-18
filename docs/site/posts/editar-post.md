@@ -1,6 +1,6 @@
-# 9. Como criar e editar um Post
+# Como criar e editar um Post
 
-Antes de começar, vale rever o que é um post e quando usá-lo (ver [Conceitos básicos › 7. O que é um Post](../conceitos-basicos/07-post.md)). O editor é o mesmo das páginas: tudo o que está em [8. Como criar e editar uma Página](08-editar-pagina.md) sobre blocos, revisões e opções do Blocksy vale também para os posts.
+Antes de começar, vale rever o que é um post e quando usá-lo (ver [O que é um Post](README.md)). O editor é o mesmo das páginas: tudo o que está em [Como criar e editar uma Página](../paginas/editar-pagina.md) sobre blocos, revisões e opções do Blocksy vale também para os posts.
 
 ## Criar um post
 
@@ -32,7 +32,7 @@ A **Edição rápida** (ao passar o mouse sobre o título, na lista) permite mud
 
 ## Gerenciar categorias e tags
 
-As categorias e tags dos posts ficam em **Posts > Categorias** e **Posts > Tags**. O passo a passo completo para criar, renomear, excluir, juntar categorias e aplicá-las a vários posts de uma vez está em [12. Como editar as categorias e tags dos posts](12-editar-categorias-e-tags.md).
+As categorias e tags dos posts ficam em **Posts > Categorias** e **Posts > Tags**. O passo a passo completo para criar, renomear, excluir, juntar categorias e aplicá-las a vários posts de uma vez está em [Como editar as categorias e tags dos posts](categorias-e-tags.md).
 
 {% hint style="success" %}
 **Poucas categorias, bem definidas**

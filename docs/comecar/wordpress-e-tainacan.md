@@ -1,4 +1,4 @@
-# 2. Qual a diferença entre WordPress e Tainacan
+# Qual a diferença entre WordPress e Tainacan
 
 O site do Teatro Musicado SP é feito com duas ferramentas que trabalham juntas, e as duas aparecem no mesmo painel administrativo. Saber qual delas cuida de cada coisa evita procurar uma tela no lugar errado.
 
@@ -23,15 +23,15 @@ Se o site fosse um museu, o WordPress seria o prédio: a fachada, as salas, a si
 | Cadastrar ou corrigir uma peça, pessoa ou companhia do acervo        | Tainacan   | Tainacan > Coleções                                            |
 | Criar ou ajustar um vocabulário (gêneros, idiomas, nacionalidades)   | Tainacan   | Tainacan > Taxonomias                                          |
 | Exportar os dados do acervo para uma planilha                        | Tainacan   | Tainacan > Exportadores                                        |
-| Atualizar o Tainacan ou outro plugin                                 | WordPress  | Plugins (ver [Operações › 11](../operacoes-do-dia-a-dia/11-gerenciar-plugins.md)) |
+| Atualizar o Tainacan ou outro plugin                                 | WordPress  | Plugins (ver [Como atualizar e configurar plugins](../site/plugins/gerenciar-plugins.md)) |
 
 ## Onde os dois se encontram
 
 As duas ferramentas compartilham algumas coisas, e por isso convém conhecê-las:
 
-* **O mesmo painel e o mesmo login.** Não há senha separada para o Tainacan: quem entra no WordPress (ver [1. Onde é o login administrativo do WordPress](01-login-administrativo.md)) acessa o Tainacan pelo menu lateral.
+* **O mesmo painel e o mesmo login.** Não há senha separada para o Tainacan: quem entra no WordPress (ver [Onde é o login administrativo do WordPress](login-administrativo.md)) acessa o Tainacan pelo menu lateral.
 * **A mesma Biblioteca de Mídia.** As imagens enviadas para os itens do acervo ficam guardadas na Mídia do WordPress, ao lado das imagens usadas em páginas e posts.
-* **O mesmo tema.** A aparência das páginas públicas do acervo (listas de coleções, fichas de itens) é dada pelo tema do WordPress — no caso deste projeto, o Blocksy (ver [Conceitos básicos › 8. O que é um Tema](../conceitos-basicos/08-tema.md)).
+* **O mesmo tema.** A aparência das páginas públicas do acervo (listas de coleções, fichas de itens) é dada pelo tema do WordPress — no caso deste projeto, o Blocksy (ver [O que é um Tema](../site/tema/README.md)).
 
 {% hint style="success" %}
 **Regra prática**
